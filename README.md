@@ -6,7 +6,7 @@ A Python-based analysis using synthetic customer data to examine factors associa
 In subscription-based services, retaining existing customers is often more cost-effective than acquiring new ones. Understanding the behavioral triggers that lead to "churn" (customers leaving the service) is essential for improving product-led growth and refining customer success strategies.
 
 ## Project Objective
-To analyze the relationship between user engagement, subscription tiers, and support interactions to identify key predictors of customer churn and provide actionable retention strategies.
+To analyse the relationship between user engagement, subscription tiers, and support interactions to identify key predictors of customer churn and provide actionable retention strategies.
 
 ## Data
 This project uses a synthetic dataset (150 users) designed to reflect realistic SaaS (Software as a Service) user behavior and friction points.  

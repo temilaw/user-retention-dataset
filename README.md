@@ -11,10 +11,10 @@ To analyse the relationship between user engagement, subscription tiers, and sup
 ## Data
 This project uses a synthetic dataset (150 users) designed to reflect realistic SaaS (Software as a Service) user behavior and friction points.  
 The dataset includes:
-- Usage Sessions: Number of times a user engaged with the platform.
-- Support Contact: Indicator of whether the user reached out to the support team.
-- Subscription Type: Basic vs. Premium tiers.
-- Churn Status: Derived from engagement thresholds and support interaction outcomes.
+- Usage sessions: the number of times a user engaged with the platform.
+- Support contact: whether or not the user reached out to the support team.
+- Subscription type: Basic vs. Premium tiers.
+- Churn status: derived from engagement thresholds and support interaction outcomes.
 
 Synthetic data was used to model specific behavioral patterns, such as the correlation between low usage and high churn, while maintaining complete data privacy.
 
